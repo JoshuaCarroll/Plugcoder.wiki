@@ -24,7 +24,7 @@ _I know some of this information to be incorrect - specifically the Channels sec
 | 6-35 | Name, remaining 15 characters.                          |
 
 ### Rx Groups (96 bytes per entry)
-| Byte  | function                                                                |
+| Byte  | Function                                                                |
 |-------|-------------------------------------------------------------------------|
 | 0     | Name Low Byte of first character                                        |
 | 1     | Name High Byte of first character                                       |
@@ -34,7 +34,7 @@ _I know some of this information to be incorrect - specifically the Channels sec
 | 34-95 | Index numbers of remaining Contacts (up to 32entries 2 bytes per entry) |
 
 ### Zones (64 Bytes per Entry)
-| Byte  | function                                                                 |
+| Byte  | Function                                                                 |
 |-------|--------------------------------------------------------------------------|
 | 0     | Name Low Byte of first character                                         |
 | 1     | Name High Byte of first character                                        |
@@ -44,7 +44,7 @@ _I know some of this information to be incorrect - specifically the Channels sec
 | 34-63 | Index Numbers of remaining channels (up to 16 entries 2 bytes per entry) |
 
 ### Scan Lists (104 Bytes per Entry)
-| Byte   | function                                                                   |
+| Byte   | Function                                                                   |
 |--------|----------------------------------------------------------------------------|
 | 0      | Name Low Byte of first character                                           |
 | 1      | Name High Byte of first character                                          |
@@ -55,7 +55,7 @@ _I know some of this information to be incorrect - specifically the Channels sec
 | 42-103 | Index numbers of remaining channels (up to 32 Entries 2 bytes per channel) |
 
 ### Channels (64 Bytes per Entry)
-| Byte  | function                          |
+| Byte  | Function                          |
 |-------|-----------------------------------|
 | 00    | 0x61=Analogue 0x62=Digital        |
 | 01    |                                   |
