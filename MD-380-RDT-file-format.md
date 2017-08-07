@@ -10,7 +10,7 @@ _I know some of this information to be incorrect - specifically the Channels sec
 | Zones          | 14C05        | 84997  | 64              | 250               | 18A84             | 100996 |
 | Scan lists     | 18A85        | 100997 | 104             | 250               | 1F015             | 126997 |
 | Unknown        | 1F015        | 126997 | 16              | 1                 | 1F024             | 127012 |
-| Channels       | 1F025        |        | 64              | 1000              | 2EA24             | 191012 |
+| Channels       | 1F025        | 127013 | 64              | 1000              | 2EA24             | 191012 |
 
 ### Contacts (36 bytes per entry)
 | Byte | Function                                                |
