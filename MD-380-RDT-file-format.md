@@ -1,5 +1,8 @@
 This version of the memory map was taken from http://www.qsl.net/kb9mwr/projects/dv/dmr/md-380%20rdt%20file%20format.pdf on 7 August 2017.
 
+_I know some of this information to be incorrect - specifically the Channels section._
+
+
 |Function   |Offset (hex)   |Offset (dec)   |Bytes per entry   |Number of entries   |Last offset (hex)   |Last offset (dec)   |
 |---|---|---|---|---|---|---|
 |Contacts   |061A5   |24997   |36   |1000   |0EE44   |60996   |
