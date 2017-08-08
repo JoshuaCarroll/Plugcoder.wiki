@@ -35,7 +35,7 @@
 | 34-95 | Index numbers of remaining Contacts (up to 32entries 2 bytes per entry) |
 
 
-### Zones (64 Bytes per Entry)
+### Zones
 
 | Byte  | Function                                                                 |
 |-------|--------------------------------------------------------------------------|
@@ -47,7 +47,7 @@
 | 34-63 | Index Numbers of remaining channels (up to 16 entries 2 bytes per entry) |
 
 
-### Scan Lists (104 Bytes per Entry)
+### Scan Lists
 
 | Byte   | Function                                                                   |
 |--------|----------------------------------------------------------------------------|
@@ -60,7 +60,7 @@
 | 42-103 | Index numbers of remaining channels (up to 32 Entries 2 bytes per channel) |
 
 
-### Channels (64 Bytes per Entry)
+### Channels
 
 | Byte  | Function                          |
 |-------|-----------------------------------|
