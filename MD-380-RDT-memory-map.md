@@ -2,12 +2,12 @@
 
 | Function       | Offset (hex) | (dec)  | Bytes per entry | Number of entries | Last offset (hex) | (dec)  |
 |----------------|--------------|--------|-----------------|-------------------|-------------------|--------|
-| Contacts       | 061A5        | 24997  | 36              | 1000              | 0EE44             | 60996  |
-| Receive groups | 0EE45        | 60997  | 96              | 250               | 14C04             | 84996  |
-| Zones          | 14C05        | 84997  | 64              | 250               | 18A84             | 100996 |
-| Scan lists     | 18A85        | 100997 | 104             | 250               | 1F015             | 126997 |
-| Unknown        | 1F015        | 126997 | 16              | 1                 | 1F024             | 127012 |
-| Channels       | 1F025        | 127013 | 64              | 1000              | 2EA24             | 191012 |
+| Contacts       | 0x061A5      | 24997  | 36              | 1000              | 0x0EE44           | 60996  |
+| Receive groups | 0x0EE45      | 60997  | 96              | 250               | 0x14C04           | 84996  |
+| Zones          | 0x14C05      | 84997  | 64              | 250               | 0x18A84           | 100996 |
+| Scan lists     | 0x18A85      | 100997 | 104             | 250               | 0x1F015           | 126997 |
+| UNKNOWN        | 0x1F015      | 126997 | 16              | 1                 | 0x1F024           | 127012 |
+| Channels       | 0x1F025      | 127013 | 64              | 1000              | 0x2EA24           | 191012 |
 
 
 ### Contacts
@@ -64,19 +64,19 @@
 
 | Byte  | Function                          |
 |-------|-----------------------------------|
-| 00    | 0x61=Analogue 0x62=Digital        |
+| 00    | 0x61=Analogue 0x62=Digital  ??    |
 | 01    |                                   |
 | 02    |                                   |
 | 03    |                                   |
-| 04    | Power Level H=0x24 L=0x04         |
+| 04    | Power level H=0x24 L=0x04   ??    |
 | 05    |                                   |
-| 06    | Contact Index Low Byte            |
-| 07    | Contact Index High Byte           |
-| 08    |                                   |
-| 09    |                                   |
-| 10    |                                   |
-| 11    |                                   |
-| 12    | RX Group Index                    |
+| 06    | Contact index low byte            |
+| 07    | Contact index high byte           |
+| 08    | TOT                               |
+| 09    | TOT re-key delay                  |
+| 10    | Emergency index                   |
+| 11    | Scan list index                   |
+| 12    | RX group index                    |
 | 13    |                                   |
 | 14    |                                   |
 | 15    |                                   |
@@ -88,12 +88,12 @@
 | 21    | Tx Freq 10 khz, 1khz BCD          |
 | 22    | Tx Freq 1 mhz, 100khz BCD         |
 | 23    | Tx Freq 100 mhz, 10 mhz BCD       |
-| 24    |                                   |
-| 25    |                                   |
-| 26    |                                   |
-| 27    |                                   |
-| 28    |                                   |
-| 29    |                                   |
+| 24    | Dec low BCD                       |
+| 25    | Dec high BCD                      |
+| 26    | Enc low BCD                       |
+| 27    | Enc high BCD                      |
+| 28    | Receive DTMF #                    |
+| 29    | Transmit DTMF #                   |
 | 30    |                                   |
 | 31    |                                   |
 | 32    | Name Low Byte of first character  |
